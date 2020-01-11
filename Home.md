@@ -1,4 +1,4 @@
-Website designed for searching, viewing and saving items from a game called Ragnarok M Eternal Love.
+Poringdrops is a website designed for searching, viewing and saving items from a game called Ragnarok M Eternal Love.
 
 Name is from two monsters in the game, "Poring" + "Drops".
 
