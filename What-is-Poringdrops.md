@@ -13,7 +13,3 @@ Other websites for the game do not have a save function and require the user to 
 * Adding currency to account to determine if user can afford the item
 * User post area for bugs and etc+
 * News Articles+
-
-+ = plus feature
-
-
