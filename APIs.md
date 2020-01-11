@@ -1,1 +1,2 @@
-API from poring.world, and poporing.life.
+* poring.world API
+* poporing.life API
