@@ -1,0 +1,6 @@
+* [react](https://www.npmjs.com/package/react)
+* [react-dom](https://www.npmjs.com/package/react-dom)
+* [react-dom-router](https://www.npmjs.com/package/react-router-dom)
+* [express](https://www.npmjs.com/package/express)
+* [mongoose](https://www.npmjs.com/package/mongoose)
+* [lodash](https://www.npmjs.com/package/lodash)
